@@ -58,7 +58,7 @@ O Claude vai seguir o processo sozinho:
 4. as três direções lado a lado, para você escolher;
 5. a tela escolhida, construída;
 6. o render no tamanho real;
-7. a nota do crítico e mais uma passada até chegar a 8.
+7. duas notas do crítico, experiência (a tela resolve o problema do jeito mais fácil) e interface (sem cara de IA), e mais uma passada até as duas chegarem a 8.
 
 Você escolhe a direção. O resto ele faz.
 
@@ -67,7 +67,7 @@ Você escolhe a direção. O resto ele faz.
 ## O que tem aqui
 
 - `SKILL.md`: o processo que o Claude segue.
-- `critico.md`: a instrução do crítico, com a lista de sinais de cara de IA.
+- `critico.md`: a instrução do crítico, com os sinais de experiência ruim e de cara de IA.
 - `scripts/render.mjs`: tira o print da tela no tamanho do iPhone.
 - `scripts/lado-a-lado.html`: monta as direções lado a lado numa imagem só.
 - `exemplos/sobra/`: o primeiro teste, com o antes e depois e as três direções.

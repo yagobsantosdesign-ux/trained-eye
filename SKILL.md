@@ -1,6 +1,6 @@
 ---
 name: design-com-conceito
-description: Processo para desenhar telas e apps que não tenham cara de feitos por IA - conceito real antes de estilo, o nível (minimalista ou elaborado) decidido pelo conceito, três direções antes de uma, render no tamanho real do iPhone e um crítico separado que dá nota contra os sinais de IA antes de mostrar. Use sempre que pedirem uma tela nova, um app novo, uma landing, um redesenho, "refaz essa tela", "tá com cara de IA", "tá genérico", "faz algo diferente", ou quando você for desenhar a tela principal de qualquer produto. Também serve para o teste de antes e depois (Claude sozinho contra Claude com a skill). Não use para ajuste pequeno numa tela que já tem direção aprovada.
+description: Processo para desenhar telas e apps que não tenham cara de feitos por IA - conceito real antes de estilo, o nível (minimalista ou elaborado) decidido pelo conceito, três direções antes de uma, render no tamanho real do iPhone e um crítico separado que dá duas notas, experiência (a tela resolve o problema do jeito mais organizado e fácil) e interface (conceito, visual, fora da caixa), as duas com 8 ou mais, antes de mostrar. Use sempre que pedirem uma tela nova, um app novo, uma landing, um redesenho, "refaz essa tela", "tá com cara de IA", "tá genérico", "faz algo diferente", ou quando você for desenhar a tela principal de qualquer produto. Também serve para o teste de antes e depois (Claude sozinho contra Claude com a skill). Não use para ajuste pequeno numa tela que já tem direção aprovada.
 ---
 
 # Design com conceito
@@ -9,6 +9,20 @@ A IA já faz tela bonita. O problema é que sai tudo igual: cartão arredondado,
 gradiente suave, painel, nenhuma ideia. **Bonito não é diferente.** Esta skill
 obriga a começar por uma ideia e a provar, com um crítico de fora, que o
 resultado não parece feito por IA.
+
+## A regra: experiência e interface juntas
+
+Toda tela equilibra duas coisas, e uma não paga a outra:
+- **Experiência:** resolver o problema que aquela tela existe para resolver,
+  do jeito mais organizado e fácil possível. A pessoa entende onde está, acha
+  o que veio buscar e faz a ação principal sem pensar.
+- **Interface:** o conceito, o visual, o que sai da caixa.
+
+Conceito forte com uso ruim é peça de portfólio, não produto. Uso perfeito sem
+conceito é o app genérico de sempre. Na dúvida entre as duas, a experiência
+decide a estrutura (o que aparece, em que ordem, quantos toques) e o conceito
+decide a pele e os gestos. Por isso o crítico dá **duas notas** e a tela só
+passa com **as duas em 8 ou mais**.
 
 O fluxo: **briefing → conceito → nível e expressão → três direções → escolha → construir →
 render → crítica → mais uma passada → mostrar.**
@@ -32,6 +46,10 @@ Escrever, antes de desenhar, em quatro linhas:
 E a **lista do que a tela precisa mostrar**, tirada do pedido (por exemplo:
 saldo do mês, valor por dia, gastos de hoje, se foi Pix ou cartão, a fatura).
 O conceito veste essa lista; nunca corta item dela.
+
+E as **tarefas da tela em ordem de frequência**, com o caminho de cada uma
+(quantos toques, onde o polegar alcança). A primeira tarefa precisa ser a mais
+visível e a mais curta; a estrutura nasce daqui, antes do conceito.
 
 ## 2. Conceito, não adjetivo
 
@@ -82,6 +100,9 @@ biblioteca e a textura imitando material.
   conceito, nunca três variações de cor.
 - **Mesmo conteúdo nas três** (mesmos dados, mesmo texto), para comparar só o
   design. Dados realistas, nada de "John Doe" ou lorem.
+- **Mesma estrutura de tarefas nas três**: o conceito muda a pele e os
+  gestos, não esconde a ação principal nem aumenta o caminho. Antes de
+  mostrar, conferir cada direção contra a lista do briefing e as tarefas.
 - Uma página HTML por direção (`direcoes/a.html`, `b.html`, `c.html`),
   renderizadas (passo 6) e montadas lado a lado.
 - Mostrar as três, cada uma com o conceito em uma linha, e recomendar uma com o
@@ -121,23 +142,25 @@ Quem desenhou não aprova. Abrir **um subagente novo** (ferramenta Agent, tipo
 `general-purpose`) com:
 - O conteúdo de `critico.md` (nesta pasta) como instrução.
 - O caminho dos PNGs.
-- O conceito, o nível e o briefing, em poucas linhas.
+- O conceito, o nível e o briefing (a lista do que a tela mostra e as
+  tarefas em ordem de frequência), em poucas linhas.
 - Nada do seu raciocínio, para ele não sair ancorado.
 
-Ele devolve uma nota de 1 a 10 ("um diretor de arte diria que uma IA fez
-isso?", 10 = ninguém diria), o que falta do briefing, se usaria todo dia e os
-sinais achados, com onde e como corrigir.
+Ele devolve **duas notas de 1 a 10**: **experiência** ("alguém que nunca viu
+o app faz a tarefa principal de primeira, sem pensar?") e **interface** ("um
+diretor de arte diria que uma IA fez isso?", 10 = ninguém diria), o que falta
+do briefing e os sinais achados, com onde e como corrigir.
 
 ## 8. Mais uma passada
 
-- Nota **abaixo de 8**: corrigir o que ele apontou, renderizar e abrir **outro
+- **Qualquer uma das duas notas abaixo de 8**: corrigir o que ele apontou, renderizar e abrir **outro
   subagente novo** (nunca o mesmo, para não ficar condescendente).
 - No máximo **três rodadas**. Se não chegou a 8, mostrar mesmo assim, dizendo a
   nota e o que travou.
 
 ## 9. Mostrar
 
-Em poucas linhas: o print final, o conceito em uma linha, a nota da crítica e
+Em poucas linhas: o print final, o conceito em uma linha, as duas notas da crítica e
 o que ela pegou que foi corrigido.
 
 ---
@@ -149,7 +172,7 @@ Para provar que funciona:
    deste app em um HTML, para iPhone") e nada desta skill.
 2. **Versão B:** o fluxo inteiro desta skill.
 3. Renderizar as duas no mesmo tamanho e montar lado a lado.
-4. Um crítico novo dá nota às duas **sem saber qual é qual** (ordem sorteada,
+4. Um crítico novo dá as duas notas (experiência e interface) às duas versões **sem saber qual é qual** (ordem sorteada,
    nomes "X" e "Y").
 
 O exemplo em `exemplos/sobra/` é o primeiro teste: um app de gastos. Sozinho,
