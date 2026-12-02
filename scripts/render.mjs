@@ -91,6 +91,9 @@ try {
   });
   await cdp("Page.navigate", { url: alvo });
   for (let i = 0; i < 100 && !eventos.includes("Page.loadEventFired"); i++) await espera(100);
+  // sem <meta viewport>, o modo celular monta a página em 980 px; injeta uma se faltar
+  await cdp("Runtime.evaluate", { expression: `(()=>{if(!document.querySelector('meta[name=viewport]')){const m=document.createElement('meta');m.name='viewport';m.content='width=device-width, initial-scale=1';document.head.appendChild(m);}})()` });
+  await espera(300);
   // fontes da web e animações de entrada
   await cdp("Runtime.evaluate", { expression: "document.fonts.ready.then(()=>true)", awaitPromise: true });
   await espera(1500);
