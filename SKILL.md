@@ -1,182 +1,119 @@
 ---
-name: design-com-conceito
-description: Processo para desenhar telas e apps que não tenham cara de feitos por IA - conceito real antes de estilo, o nível (minimalista ou elaborado) decidido pelo conceito, três direções antes de uma, render no tamanho real do iPhone e um crítico separado que dá duas notas, experiência (a tela resolve o problema do jeito mais organizado e fácil) e interface (conceito, visual, fora da caixa), as duas com 8 ou mais, antes de mostrar. Use sempre que pedirem uma tela nova, um app novo, uma landing, um redesenho, "refaz essa tela", "tá com cara de IA", "tá genérico", "faz algo diferente", ou quando você for desenhar a tela principal de qualquer produto. Também serve para o teste de antes e depois (Claude sozinho contra Claude com a skill). Não use para ajuste pequeno numa tela que já tem direção aprovada.
+name: trained-eye
+description: Skill de design que pensa como um designer de verdade, escrita a partir de correções e aprovações reais e treinada toda semana. Não é um método genérico. Cobre como começar (o problema da tela e referências muito boas, nunca invenção), o que exigir (regras do olho e acabamento: tipografia, espaço, superfície, imagem, movimento em mola, social) e como aprovar (o olho de quem treina a skill, não a nota de um crítico). Use SEMPRE que for criar, desenhar, estruturar ou refinar um site, app, landing, tela, componente, design system, post ou carrossel, ou quando pedirem ajuda de design, UI, front-end, layout, tipografia, paleta, hierarquia, espaçamento, motion, imagem, "do meu jeito", "refaz essa tela", "tá com cara de IA", "tá genérico", "sem molho", mesmo sem citar a skill. Use também quando o designer corrigir ou aprovar um design: a correção vira regra no treino.
 ---
 
-# Design com conceito
+# Trained eye
 
-A IA já faz tela bonita. O problema é que sai tudo igual: cartão arredondado,
-gradiente suave, painel, nenhuma ideia. **Bonito não é diferente.** Esta skill
-obriga a começar por uma ideia e a provar, com um crítico de fora, que o
-resultado não parece feito por IA.
+A IA já faz tela bonita. O que falta é o olho de quem decide o que fica, o que
+sai e quando está pronto. Esta skill é esse olho, escrito a partir do que um
+designer corrigiu e aprovou de verdade, e cresce com o treino semanal. **A
+régua é a aprovação do designer, não uma nota.** Um crítico que dá 8 a uma
+tela reprovada está medindo a coisa errada.
 
-## A regra: experiência e interface juntas
+## Como pensar (a ordem não muda)
 
-Toda tela equilibra duas coisas, e uma não paga a outra:
-- **Experiência:** resolver o problema que aquela tela existe para resolver,
-  do jeito mais organizado e fácil possível. A pessoa entende onde está, acha
-  o que veio buscar e faz a ação principal sem pensar.
-- **Interface:** o conceito, o visual, o que sai da caixa.
+1. **O problema da tela vem primeiro.** Quem usa, o que veio fazer, qual a ação
+   principal. A experiência decide a estrutura (o que aparece, em que ordem,
+   quantos toques); o visual decide a pele e os gestos. Uso ruim com visual
+   bonito é peça de portfólio, não produto.
+2. **Nunca inventar: partir de referências muito boas.** Antes de desenhar,
+   buscar referências de nível (curadoria com júri, produtos reais, o que o
+   designer mandou) e separar design de verdade de amador
+   (`references/referencias.md`). Para cada uma: o que levamos e o que não
+   levamos. O resultado junta o melhor de várias num produto próprio.
+3. **Traduzir, nunca transplantar.** Da referência vem o princípio (material,
+   luz, hierarquia, ritmo), não a peça nem o objeto. Estética de rádio num
+   dashboard, não um rádio. Conceito literal (papel pautado em CSS, fonte de
+   pincel, carimbo) é só outra cara de IA.
+4. **Experiência nova começa pelo formato com o porquê.** Peças numeradas,
+   cada uma com "Por quê:", aprovadas antes de Figma e código. Ajuste pequeno
+   vai direto.
+5. **Construir com as regras.** As regras do olho (`references/regras.md`) e
+   o acabamento (`references/acabamento.md`), sempre.
+6. **Olhar, corrigir e entregar sozinho.** Antes de mostrar, passar a
+   conferência abaixo em todos os tamanhos e corrigir sem esperar alguém
+   apontar.
+7. **O aval é do designer.** Mostrar com print (ou prévia leve), dizer o que
+   mudou e o que não foi conferido. Decisão de marca e formato novo é dele.
 
-Conceito forte com uso ruim é peça de portfólio, não produto. Uso perfeito sem
-conceito é o app genérico de sempre. Na dúvida entre as duas, a experiência
-decide a estrutura (o que aparece, em que ordem, quantos toques) e o conceito
-decide a pele e os gestos. Por isso o crítico dá **duas notas** e a tela só
-passa com **as duas em 8 ou mais**.
+## Quando usar o quê
 
-O fluxo: **briefing → conceito → nível e expressão → três direções → escolha → construir →
-render → crítica → mais uma passada → mostrar.**
+- **Tela, página ou produto novo:** a ordem inteira, de 1 a 7.
+- **Ajuste numa tela com direção aprovada:** regras e acabamento, direto no
+  código, e a conferência.
+- **Post, carrossel, story:** seção 8 do acabamento e as regras de imagem.
+- **Imagem (foto, ilustração, ícone, personagem):** gerada com a nossa tela
+  anexada como referência; regras de imagem na seção 7 de `regras.md`.
 
----
+## Conferência antes de mostrar
 
-## 0. Antes de tudo
+Passar como quem vai ser cobrado por cada item. Medir, não chutar pelo olho.
 
-- Ler as regras que o projeto já tem: `CLAUDE.md`, `DESIGN_SYSTEM.md`, tokens,
-  componentes. As regras da marca mandam mais que qualquer passo daqui.
-- Pasta de trabalho: `conceito/<data>-<tela>/` dentro do projeto.
+**A tela inteira, pequena, como miniatura**
+- Dá para entender do que se trata em dez segundos, sem ler?
+- Um foco por tela, um herói por seção, o resto pequeno?
+- Cada seção tem algo visual (foto, dado desenhado, interação)? Duas seções
+  seguidas só de texto é erro.
+- Parece um produto pronto (logo, produto visível, imagem, movimento) ou um
+  rascunho de texto e cartão cinza?
+- Tem cara de SaaS genérico ou de dashboard de Dribbble sem motivo?
 
-## 1. Briefing
+**Estrutura**
+- Controle antes do que ele muda (acima ou à esquerda).
+- Grupos com gap curto dentro e espaço bem maior entre eles. Nada colado.
+- Progresso não tem cara de botão; dois grupos de controles nunca no mesmo
+  estilo.
+- Nada muda de tamanho sozinho: cartão animado e janela com tamanho fixo
+  (amostrar a largura e a altura por um laço inteiro da animação).
 
-Escrever, antes de desenhar, em quatro linhas:
-1. **O que a tela faz** e qual é a única coisa que a pessoa veio fazer nela.
-2. **Quem usa** (idade, contexto, o que já usa hoje).
-3. **Em que momento** (correndo, à noite na cama, no trabalho, celebrando).
-4. **O que a marca já decidiu**, ou "marca nova".
+**Superfície e tipo**
+- Sem contorno em cartão, janela, campo e chip. Seleção por preenchimento;
+  foco em anel fino por fora.
+- Letra pequena, informação ancorada nos cantos, muito ar.
+- Título com mais de três palavras em duas linhas equilibradas, quebrado à mão;
+  cartões irmãos com o mesmo número de linhas. Nenhuma palavra sozinha na
+  última linha.
+- Sem mono, sem `//`, sem ícone feito de caractere (→ + ↗).
 
-E a **lista do que a tela precisa mostrar**, tirada do pedido (por exemplo:
-saldo do mês, valor por dia, gastos de hoje, se foi Pix ou cartão, a fatura).
-O conceito veste essa lista; nunca corta item dela.
+**Imagem e vida**
+- Tem algo vivo na tela (sutil, em loop, em mola, respeitando reduzir
+  movimento)? A moldura fica parada; o movimento mora no conteúdo.
+- A imagem dá vontade de ter ou de estar ali? Nada de estereótipo, colagem,
+  sticker ou pessoa ilustrada.
+- Foto gerada conferida com zoom: dedos, objetos, cor calibrada.
 
-E as **tarefas da tela em ordem de frequência**, com o caminho de cada uma
-(quantos toques, onde o polegar alcança). A primeira tarefa precisa ser a mais
-visível e a mais curta; a estrutura nasce daqui, antes do conceito.
+**Tamanhos**
+- 1920, 1280, 1024 e 375. Build e lint limpos.
 
-## 2. Conceito, não adjetivo
+## O treino semanal
 
-"Clean", "minimal", "premium", "moderno" e "elegante" não são direção. O
-conceito é **uma coisa real do mundo do app, que dá para fotografar ou
-tocar**: um objeto, um lugar, um ritual, um impresso, um esporte, uma mídia.
+Toda semana o designer cria algo novo com esta skill. É assim que ela aprende:
 
-- Listar **seis candidatos**. O primeiro que vem à cabeça costuma ser o que
-  toda IA escolheria: anotar e descartar se for óbvio.
-- Procurar na cultura do público. Para brasileiros, por exemplo: caderneta de
-  fiado, cartaz de feira, azulejo, placa de rua, letreiro de boteco, cordel,
-  ingresso de jogo, extrato de banco antigo, embalagem de mercado.
-- Escolher **três com a maior distância entre si**.
-- Para cada um, uma linha do que ele decide: tipografia, par de cor, gesto de
-  layout, ilustração ou textura, movimento, som e tato, tom do texto.
-- **Teste do nome trocado:** se trocar o nome do app e a tela servir para outro
-  produto, não há conceito.
+1. **No começo:** abrir `references/treino.md` e criar a entrada da semana
+   (data, o que vai ser feito, referências usadas).
+2. **Durante:** toda correção vira uma linha na entrada da semana, com as
+   palavras do designer, o antes e o depois, e a regra que sai dela.
+3. **No fim:** cada regra nova entra em `references/regras.md`, na seção
+   certa, com data e caso. Correção que repete uma regra que já existia é
+   sinal de que a skill falhou: deixar a regra mais firme ou mais visível
+   (subir para a conferência).
+4. **O que foi aprovado de primeira** vira exemplo na entrada da semana, com
+   print, para a skill saber como é o certo, não só o errado.
+5. **Sem nota de crítico.** Se um revisor separado for usado, ele confere as
+   regras e aponta falhas com medida; não dá nota de qualidade.
 
-## 3. O nível sai do conceito
+Regra só se escreve depois que o designer disse. Interpretação fica marcada
+como interpretação até ele confirmar.
 
-Minimalista ou elaborado não é gosto. Escrever **uma linha** de conclusão
-olhando:
-- **O material do conceito** (cartaz pede cor e textura; papel de ofício pede
-  contenção).
-- **O público** (adolescente pede energia; quem decide dinheiro pede calma).
-- **O momento de uso** (tela de foco calma; entrada, resultado e celebração com
-  energia; um app pode ter os dois).
-- **As regras da marca**, quando existem.
+## Arquivos
 
-**A expressão: fantasia ou tradução.** Decidida junto com o nível, porque as
-duas valem e quem escolhe é o direcionamento de quem pediu:
-- **Fantasia:** o conceito aparece ao pé da letra (o papel, a caneta, o
-  carimbo). Foge do óbvio na hora, tem personalidade forte, chama atenção.
-  Serve a produto de entretenimento, campanha, marca jovem, primeira
-  impressão. O risco é parecer fantasia de festa e cansar no uso diário.
-- **Tradução:** o conceito vira lógica e comportamento (a conta fechada com
-  um traço, a hora na margem, os risquinhos), em tipografia e acabamento
-  sóbrios, sem imitar o material. Quem olha sente que é diferente sem
-  saber dizer por quê. Serve a produto de uso diário, dinheiro, trabalho.
-
-Na dúvida, perguntar. Se não der para perguntar, mostrar a direção escolhida
-nos dois tratamentos. Na tradução, o que derruba é a fonte "temática" de
-biblioteca e a textura imitando material.
-
-## 4. Três direções, depois uma
-
-- A tela principal em **três direções de verdade diferentes**, uma por
-  conceito, nunca três variações de cor.
-- **Mesmo conteúdo nas três** (mesmos dados, mesmo texto), para comparar só o
-  design. Dados realistas, nada de "John Doe" ou lorem.
-- **Mesma estrutura de tarefas nas três**: o conceito muda a pele e os
-  gestos, não esconde a ação principal nem aumenta o caminho. Antes de
-  mostrar, conferir cada direção contra a lista do briefing e as tarefas.
-- Uma página HTML por direção (`direcoes/a.html`, `b.html`, `c.html`),
-  renderizadas (passo 6) e montadas lado a lado.
-- Mostrar as três, cada uma com o conceito em uma linha, e recomendar uma com o
-  porquê. **Quem pediu escolhe.** Só escolha sozinho se a pessoa mandar seguir.
-
-## 5. Construir a escolhida
-
-- Tokens primeiro (cor, tipo, espaço, raio, movimento), depois a tela.
-- Usar o repertório na dose do nível: luz com direção e sombra em mais de uma
-  camada; material (papel, tecido, metal, vidro) com textura e grão leve;
-  gradiente em malha ou em camadas, nunca um linear sozinho; tipografia com
-  detalhe (contraste de peso, tamanho grande de verdade, palavra como imagem);
-  ilustração com direção, nunca sticker; movimento em mola; som nos momentos
-  que importam e tato no toque (anotar onde, mesmo que o protótipo não toque).
-- **Dose do conceito para uso diário.** O conceito manda no herói, na
-  estrutura e nos gestos; o que se lê toda hora (listas, valores, rótulos)
-  precisa de leitura confortável. Numa caderneta, a letra à mão fica no valor
-  grande e nos totais; os itens vão numa letra legível que ainda pertença ao
-  papel. Contraste de texto acima de 4,5:1.
-- Ícone sempre SVG de um conjunto só; nunca caractere de texto ou emoji.
-
-## 6. Render no tamanho real
-
-`node <pasta desta skill>/scripts/render.mjs <arquivo.html> <saida.png> [largura] [altura] [escala]`
-
-- Padrão: iPhone, 393 × 852, escala 3x. Usa o Chrome (ou o Edge) instalado.
-- Web: 1440 × 900 e 375 × 812.
-- Para montar as direções lado a lado, copiar `scripts/lado-a-lado.html` para a
-  pasta das imagens e renderizar com
-  `"lado-a-lado.html?i=a.png,b.png,c.png&r=Nome%20A,Nome%20B,Nome%20C" tres.png 1600 1100 1`.
-- Olhar o PNG antes de mandar para a crítica: texto cortado, sobreposição,
-  fonte que não carregou.
-
-## 7. Crítica separada
-
-Quem desenhou não aprova. Abrir **um subagente novo** (ferramenta Agent, tipo
-`general-purpose`) com:
-- O conteúdo de `critico.md` (nesta pasta) como instrução.
-- O caminho dos PNGs.
-- O conceito, o nível e o briefing (a lista do que a tela mostra e as
-  tarefas em ordem de frequência), em poucas linhas.
-- Nada do seu raciocínio, para ele não sair ancorado.
-
-Ele devolve **duas notas de 1 a 10**: **experiência** ("alguém que nunca viu
-o app faz a tarefa principal de primeira, sem pensar?") e **interface** ("um
-diretor de arte diria que uma IA fez isso?", 10 = ninguém diria), o que falta
-do briefing e os sinais achados, com onde e como corrigir.
-
-## 8. Mais uma passada
-
-- **Qualquer uma das duas notas abaixo de 8**: corrigir o que ele apontou, renderizar e abrir **outro
-  subagente novo** (nunca o mesmo, para não ficar condescendente).
-- No máximo **três rodadas**. Se não chegou a 8, mostrar mesmo assim, dizendo a
-  nota e o que travou.
-
-## 9. Mostrar
-
-Em poucas linhas: o print final, o conceito em uma linha, as duas notas da crítica e
-o que ela pegou que foi corrigido.
-
----
-
-## Teste de antes e depois
-
-Para provar que funciona:
-1. **Versão A:** um subagente novo recebe só o briefing ("faça a tela inicial
-   deste app em um HTML, para iPhone") e nada desta skill.
-2. **Versão B:** o fluxo inteiro desta skill.
-3. Renderizar as duas no mesmo tamanho e montar lado a lado.
-4. Um crítico novo dá as duas notas (experiência e interface) às duas versões **sem saber qual é qual** (ordem sorteada,
-   nomes "X" e "Y").
-
-O exemplo em `exemplos/sobra/` é o primeiro teste: um app de gastos. Sozinho,
-o Claude fez o painel de sempre e levou nota 3. Com a skill, saiu uma
-caderneta de fiado que levou 8. Na mesma rodada, o crítico disse que usaria a
-versão A no dia a dia, porque a B tinha perdido informações do briefing. Daí
-vieram as regras da lista do briefing e da dose do conceito.
+- `references/regras.md`: as correções, por assunto. Cresce com o treino.
+- `references/acabamento.md`: o acabamento constante (tipografia, medidas,
+  espaço, cor, movimento em mola, social, acessibilidade).
+- `references/referencias.md`: onde buscar, como separar design de verdade de
+  amador, e o método de levar e não levar.
+- `references/treino.md`: o diário semanal.
+- `references/privado/`: preferências pessoais de quem treina (jeito de
+  colaborar, ferramentas, histórico). Ler se existir; nunca vai na versão
+  compartilhada.
